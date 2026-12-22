@@ -1,0 +1,6 @@
+# Windows launchers need Windows line endings, also inside GitHub's ZIP download.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.ttf binary
+*.png binary
+public/vendor/** -text linguist-vendored

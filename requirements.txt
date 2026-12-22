@@ -1,0 +1,3 @@
+# Optional for hosting with ASGI. The desktop launcher uses only Python.
+fastapi==0.141.1
+uvicorn==0.52.1

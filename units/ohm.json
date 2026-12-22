@@ -1,0 +1,87 @@
+{
+  "id": "ohm",
+  "title": "Ohm’s law",
+  "approved_by": "",
+  "approved_on": "",
+  "approved_version": "",
+  "source": {
+    "name": "OpenStax, College Physics 2e, §20.2, Ohm’s Law: Resistance and Simple Circuits",
+    "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+    "section": "Resistance and Simple Circuits",
+    "excerpt": "current is cut in half if resistance doubles"
+  },
+  "lines": [
+    "For an ohmic resistor at constant temperature, current equals voltage divided by resistance, I = V/R.",
+    "At a fixed voltage, current is inversely proportional to resistance, so doubling the resistance halves the current.",
+    "At a fixed resistance, current is directly proportional to voltage, so doubling the voltage doubles the current."
+  ],
+  "glossary": {},
+  "questions": [
+    {
+      "question": "A resistor on a fixed 12 V supply is replaced by one with double the resistance. What happens to the current, and why?",
+      "focus": "What does the current become? How does current depend on resistance when the voltage is fixed?",
+      "follow": "Current kitna ho jaata hai? Voltage fixed ho to current resistance par kaise depend karta hai?",
+      "ideas": [
+        {
+          "text": "The current becomes half.",
+          "line": 2,
+          "find": [["current", "half"], ["current", "6 current"]],
+          "wrong": [["current", "double"], ["current", "same|unchanged"], ["more current|current increase|current is more"]]
+        },
+        {
+          "text": "At a fixed voltage, I = V/R, so more resistance means less current.",
+          "line": 1,
+          "find": [["law"], ["more resistance", "less current"], ["resistance", "increase", "current", "decrease"], ["resistance", "oppose|rokta|रोकता", "current"]],
+          "wrong": [["more resistance", "more current"], ["resistance", "increase", "current", "increase"]]
+        }
+      ],
+      "terms": ["current", "resistance", "Ohm’s law"],
+      "hint": "Write I = V/R twice, once for each resistor. Which value stays the same?",
+      "example": "On a 10 V supply, 5 Ω draws 2 A and 10 Ω draws 1 A.",
+      "frame": "The current becomes ___ because the voltage is ___ and the resistance ___.",
+      "samples": [
+        {"answer": "The current becomes half because I = V/R.", "expect": ["found", "found"]},
+        {"answer": "Current is halved.", "expect": ["found", "missing"]},
+        {"answer": "Current aadha ho jayega kyunki zyada resistance matlab kam current.", "expect": ["found", "found"]},
+        {"answer": "धारा आधी हो जाएगी", "expect": ["found", "missing"]},
+        {"answer": "The current doubles.", "expect": ["wrong", "missing"]},
+        {"answer": "Current same rahega.", "expect": ["wrong", "missing"]},
+        {"answer": "More resistance means more current.", "expect": ["wrong", "wrong"]},
+        {"answer": "I don't know.", "expect": ["missing", "missing"]}
+      ]
+    },
+    {
+      "question": "The voltage across a fixed resistor is doubled. What happens to the current, and why?",
+      "focus": "What does the current become? How does current depend on voltage when the resistance is fixed?",
+      "follow": "Current kitna ho jaata hai? Resistance fixed ho to current voltage par kaise depend karta hai?",
+      "ideas": [
+        {
+          "text": "The current doubles.",
+          "line": 3,
+          "find": [["current", "double"]],
+          "wrong": [["current", "half"], ["current", "same|unchanged"], ["less current|current decrease|current is less"]]
+        },
+        {
+          "text": "At a fixed resistance, current is directly proportional to voltage.",
+          "line": 3,
+          "find": [["law"], ["more voltage", "more current"], ["voltage", "increase", "current", "increase"], ["resistance", "same"]],
+          "wrong": [["more voltage", "less current"], ["voltage", "increase", "current", "decrease"]]
+        }
+      ],
+      "terms": ["current", "voltage", "Ohm’s law"],
+      "hint": "Write I = V/R before and after. Which value stays the same?",
+      "example": "A 4 Ω resistor draws 2 A at 8 V and 4 A at 16 V.",
+      "frame": "The current becomes ___ because the resistance is ___ and current is ___ to voltage.",
+      "samples": [
+        {"answer": "The current doubles because current is directly proportional to voltage.", "expect": ["found", "found"]},
+        {"answer": "The current becomes twice.", "expect": ["found", "missing"]},
+        {"answer": "Current dugna ho jayega kyunki resistance same hai.", "expect": ["found", "found"]},
+        {"answer": "धारा दोगुनी हो जाएगी", "expect": ["found", "missing"]},
+        {"answer": "The current becomes half.", "expect": ["wrong", "missing"]},
+        {"answer": "Current same rehta hai.", "expect": ["wrong", "missing"]},
+        {"answer": "More voltage means less current.", "expect": ["wrong", "wrong"]},
+        {"answer": "Pata nahi.", "expect": ["missing", "missing"]}
+      ]
+    }
+  ]
+}

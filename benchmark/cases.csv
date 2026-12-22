@@ -1,0 +1,35 @@
+id,set,question,english,focused_english,hindi,label
+c01,tuning,series-1,Both have the same current.,Because it is in series.,Charge ke paas ek hi raasta hai.,language_gap
+c02,tuning,series-1,Both have the same current.,There is only one path for the charge.,,complete
+c03,tuning,series-1,Both have the same current.,I don't know.,Pata nahi.,concept_gap
+c04,tuning,series-1,The bigger resistor gets less current.,It opposes the current more.,Bade resistor mein kam current jaata hai.,misconception
+c05,tuning,parallel-1,Voltage is same.,(skipped),Dono ke ends same do points par jude hain.,language_gap
+c06,tuning,parallel-1,I cannot explain.,(skipped),Dono ka voltage barabar hai.,mixed
+c07,tuning,series-2,4 ohm,It is bigger,"Current dono mein same hai, isliye V = IR se zyada drop.",language_gap
+c08,tuning,series-3,Resistance doubles.,The resistance doubles.,Current aadha ho jaata hai.,language_gap
+c09,tuning,parallel-2,2 ohm carries more,Less resistance,Pata nahi,concept_gap
+c10,tuning,parallel-3,Resistance becomes half,Supply current doubles,,complete
+c11,tuning,series-1,current is equal,because of series connection,charge kahin aur nahi ja sakta,language_gap
+c12,tuning,series-1,same current,it has to go through both as there is no other way,,complete
+c13,tuning,series-1,current same,dont know the reason,dono mein current same hota hai,concept_gap
+c14,tuning,series-1,less current in second,some current is used in first,pehle resistor mein thoda current kharch ho jaata hai,misconception
+c15,tuning,parallel-1,equal voltage,(skipped),dono battery ke same terminals se jude hain,language_gap
+c16,tuning,parallel-1,no idea,(skipped),voltage dono mein same hai,mixed
+c17,tuning,parallel-2,2 ohm,resistance is low,dono par voltage same hai aur resistance kam hai,language_gap
+c18,tuning,series-2,4 ohm has more drop,current is same in both so V is more for bigger R,,complete
+c19,tuning,series-3,resistance doubles,dont know about current,pata nahi,concept_gap
+c20,tuning,parallel-3,resistance reduces to half,(skipped),supply current dugna ho jaata hai,language_gap
+c21,tuning,parallel-1,voltage divides,big one gets more voltage,bade resistor ko zyada voltage milta hai,misconception
+c22,tuning,series-2,the four ohm one,it resists more,jiska resistance zyada uska drop zyada,concept_gap
+c23,held_out,series-1,Current is the same.,Because of series connection.,Charge ke jaane ka doosra raasta nahi hai.,language_gap
+c24,held_out,series-1,Both same,only one route is there for charge,,complete
+c25,held_out,series-1,I am not able to explain in english,(skipped),Dono mein ek hi current jaata hai kyunki raasta ek hai,language_gap
+c26,held_out,series-1,Current is less in the second one,the first one takes some,pehla wala thoda current le leta hai isliye dusre mein kam,misconception
+c27,held_out,parallel-1,The voltage is equal,that is the rule of parallel,"rule hai bas, wajah nahi pata",concept_gap
+c28,held_out,parallel-1,voltage is same in both,they are connected to the same two points,,complete
+c29,held_out,parallel-2,2 ohm has more current,because it resists less,dono ko barabar voltage milta hai isliye kam resistance mein zyada current,language_gap
+c30,held_out,parallel-2,the four ohm,it has more resistance so more current,zyada resistance hai to zyada current,misconception
+c31,held_out,series-2,4 ohm,bigger value,current dono mein barabar hai,language_gap
+c32,held_out,series-3,resistance is double,current I am not sure,current aadha ho jaayega,language_gap
+c33,held_out,series-3,The resistance adds,more resistance,resistance zyada ho jaata hai bas,uncertain
+c34,held_out,parallel-3,current increases two times,(skipped),total resistance aadha ho jaata hai,language_gap

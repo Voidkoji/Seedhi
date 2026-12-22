@@ -1,0 +1,18 @@
+{
+  "offline": {
+    "version": "753efbe0cc3beefc",
+    "model": null,
+    "date": "2026-12-22",
+    "answers": 55,
+    "answers_right": 43,
+    "ideas": 110,
+    "ideas_right": 94,
+    "shown": 62,
+    "missed": 12,
+    "false_credit": 0,
+    "cases": 12,
+    "right": 12,
+    "withheld": 0,
+    "wrong": 0
+  }
+}
