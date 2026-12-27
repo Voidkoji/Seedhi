@@ -14,5 +14,17 @@
     "right": 12,
     "withheld": 0,
     "wrong": 0
+  },
+  "gemini": {
+    "version": "d59a47bd8b4df938",
+    "model": "gemini-3.5-flash-lite",
+    "date": "2026-12-27",
+    "answers": 55,
+    "answers_right": 44,
+    "ideas": 110,
+    "ideas_right": 96,
+    "shown": 62,
+    "missed": 3,
+    "false_credit": 3
   }
 }

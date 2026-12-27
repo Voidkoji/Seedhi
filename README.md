@@ -42,13 +42,21 @@ There are no accounts, names, marks or rankings. Seedhi does not keep what a stu
 
 ## How often is it wrong?
 
-On 55 test answers it was not tuned on, the offline check read 94 of 110 ideas correctly. It missed 12 of the 62 ideas that were there and gave no credit for an idea that was not. These answers were written and labelled while Seedhi was being built, so expect more mistakes on real ones. See `benchmark/README.md` to repeat the test, run it with Gemini, or have someone else label it.
+Both checks read the same 55 test answers. The offline check was not tuned on them.
+
+| | Offline check | Gemini |
+| --- | --- | --- |
+| Ideas read correctly | 94 of 110 | 96 of 110 |
+| Ideas it missed | 12 of 62 | 3 of 62 |
+| Credit for an idea that was not there | 0 of 48 | 3 of 48 |
+
+Each check is strong where the other is weak. That is why a gap label needs both when AI is on. These answers were written and labelled while Seedhi was being built, so expect more mistakes on real ones. See `benchmark/README.md` for the details, to repeat the test, or to have someone else label it.
 
 ## Before you rely on it
 
 * A teacher must check the DC circuits unit. Until `REVIEWED_BY` in `backend/course.py` is filled in, the app says “Teacher review pending”.
 * The Hindi question always comes after the English one. Part of a “language gap” can therefore be extra thinking time. The pilot and the blind reviewer are there to measure how often that happens.
-* No student results exist yet.
+* Almost 15 friends who studied in Hindi medium have tried Seedhi. They said it was good and helpful. This is feedback only. Nobody has measured learning yet.
 
 `DEMO.md` has a tested two-minute demonstration. `PROJECT.md` covers the design, pilot, hosting and tests.
 

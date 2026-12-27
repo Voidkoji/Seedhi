@@ -32,6 +32,6 @@ Open Seedhi in a normal window, choose **Start with series circuits** and accept
 
 **Why not ask ChatGPT?** It would write the answer. Seedhi finds out what is missing and leaves the writing to the student. It also refuses to label an answer when its two checks disagree.
 
-**What does it cost for one student?** Seedhi records the tokens that Google reports for each question. `python benchmark/run.py --gemini` prints the average for one check. Multiply by the current price on Google’s pricing page. Offline checks cost nothing.
+**What does it cost for one student?** About 6 paise for one check. In a short test on 27 December 2026, 7 checks used 747 tokens in and 173 out on average, at Google’s listed price. A full question needs up to five checks. Offline checks cost nothing. Look at Google’s pricing page before you say it, because prices change.
 
-**Do you have results?** Say only what is true on the day. If the pilot is not finished, show the plan and the error rate.
+**Do you have results?** Almost 15 friends who studied in Hindi medium tried it and said it was good and helpful. Say that this is feedback and that nothing was measured. Then show the pilot plan and the error rate. Say only what is true on the day.

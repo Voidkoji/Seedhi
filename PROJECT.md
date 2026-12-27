@@ -143,9 +143,9 @@ The tests use a stand-in for Gemini. They also check every answer in `DEMO.md`, 
 
 ## Not done yet
 
-* No student has used this version, and there are no learning results.
+* There are no learning results. Almost 15 friends who studied in Hindi medium have tried Seedhi and said it was good and helpful, but nothing was measured.
 * No teacher has signed the DC circuits unit or the sample unit.
-* The Gemini check has not been measured on the benchmark.
+* Gemini has read the 55 benchmark answers once. The 12 full questions are not finished with Gemini, so the two-check rule has no score yet.
 * No independent person has labelled the benchmark.
 * No blind or low-vision user has tested it. Automatic accessibility checks and keyboard use were tested.
 * The pilot covers one pair of questions in one subject.
